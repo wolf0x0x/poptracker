@@ -26,10 +26,6 @@
     "dataSource": "live",
     "priceHistory": [
       {
-        "date": "2026-05-27",
-        "avg": 81.55
-      },
-      {
         "date": "2026-05-28",
         "avg": 84.11
       },
@@ -384,6 +380,10 @@
       {
         "date": "2026-11-17",
         "avg": 39.0
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 39.0
       }
     ],
     "story": {
@@ -429,7 +429,7 @@
         "color": "#191c1d"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "LABUBU-HAVEASEAT-02",
@@ -457,10 +457,6 @@
     "signal_en": "Low-premium candidate",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 56.37
-      },
       {
         "date": "2026-05-28",
         "avg": 56.92
@@ -816,6 +812,10 @@
       {
         "date": "2026-11-17",
         "avg": 23.49
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 23.49
       }
     ],
     "story": {
@@ -861,7 +861,7 @@
         "color": "#191c1d"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "LABUBU-FALLINWILD-03",
@@ -889,10 +889,6 @@
     "signal_en": "Track / hold",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 66.15
-      },
       {
         "date": "2026-05-28",
         "avg": 66.27
@@ -1248,6 +1244,10 @@
       {
         "date": "2026-11-17",
         "avg": 31.49
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 31.49
       }
     ],
     "story": {
@@ -1293,7 +1293,7 @@
         "color": "#191c1d"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "LABUBU-EXCITINGMACARON-04",
@@ -1321,10 +1321,6 @@
     "signal_en": "Track / hold",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 31.89
-      },
       {
         "date": "2026-05-28",
         "avg": 32.69
@@ -1680,6 +1676,10 @@
       {
         "date": "2026-11-17",
         "avg": 20.5
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 20.5
       }
     ],
     "story": {
@@ -1725,7 +1725,7 @@
         "color": "#191c1d"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "LABUBU-CATCHME-05",
@@ -1753,10 +1753,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 56.17
-      },
       {
         "date": "2026-05-28",
         "avg": 54.35
@@ -2112,6 +2108,10 @@
       {
         "date": "2026-11-17",
         "avg": 159.5
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 159.5
       }
     ],
     "story": {
@@ -2137,7 +2137,7 @@
         "color": "#191c1d"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "LABUBU-FRUITS-06",
@@ -2165,10 +2165,6 @@
     "signal_en": "Track / hold",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 50.59
-      },
       {
         "date": "2026-05-28",
         "avg": 50.24
@@ -2524,6 +2520,10 @@
       {
         "date": "2026-11-17",
         "avg": 22.87
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 22.87
       }
     ],
     "story": {
@@ -2575,7 +2575,7 @@
         "color": "#ffc857"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "LABUBU-CAMPING-07",
@@ -2603,10 +2603,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 65.23
-      },
       {
         "date": "2026-05-28",
         "avg": 63.89
@@ -2962,6 +2958,10 @@
       {
         "date": "2026-11-17",
         "avg": 26.99
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 26.99
       }
     ],
     "story": {
@@ -3013,7 +3013,7 @@
         "color": "#6389a8"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "LABUBU-ART-08",
@@ -3041,10 +3041,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 36.92
-      },
       {
         "date": "2026-05-28",
         "avg": 36.24
@@ -3400,6 +3396,10 @@
       {
         "date": "2026-11-17",
         "avg": 26.82
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 26.82
       }
     ],
     "story": {
@@ -3451,7 +3451,7 @@
         "color": "#9f8cff"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "LABUBU-ZODIAC-09",
@@ -3479,10 +3479,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 52.84
-      },
       {
         "date": "2026-05-28",
         "avg": 51.98
@@ -3838,6 +3834,10 @@
       {
         "date": "2026-11-17",
         "avg": 45.07
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 45.07
       }
     ],
     "story": {
@@ -3889,7 +3889,7 @@
         "color": "#191c1d"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "LABUBU-SPACE-10",
@@ -3917,10 +3917,6 @@
     "signal_en": "Track / hold",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 49.99
-      },
       {
         "date": "2026-05-28",
         "avg": 51.77
@@ -4276,6 +4272,10 @@
       {
         "date": "2026-11-17",
         "avg": 20.26
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 20.26
       }
     ],
     "story": {
@@ -4327,7 +4327,7 @@
         "color": "#50e3c2"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "SKULLPANDA-INKPLUM-01",
@@ -4355,10 +4355,6 @@
     "signal_en": "Low-premium candidate",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 36.68
-      },
       {
         "date": "2026-05-28",
         "avg": 35.73
@@ -4714,6 +4710,10 @@
       {
         "date": "2026-11-17",
         "avg": 15.0
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 15.0
       }
     ],
     "story": {
@@ -4789,7 +4789,7 @@
         "color": "#50e3c2"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "SKULLPANDA-CITYOFNIGHT-02",
@@ -4817,10 +4817,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 42.21
-      },
       {
         "date": "2026-05-28",
         "avg": 41.59
@@ -5176,6 +5172,10 @@
       {
         "date": "2026-11-17",
         "avg": 29.99
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 29.99
       }
     ],
     "story": {
@@ -5251,7 +5251,7 @@
         "color": "#191c1d"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "SKULLPANDA-EVERYDAYWONDERLAND-03",
@@ -5279,10 +5279,6 @@
     "signal_en": "Low-premium candidate",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 49.07
-      },
       {
         "date": "2026-05-28",
         "avg": 46.16
@@ -5638,6 +5634,10 @@
       {
         "date": "2026-11-17",
         "avg": 14.0
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 14.0
       }
     ],
     "story": {
@@ -5689,7 +5689,7 @@
         "color": "#e0d6c8"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "SKULLPANDA-MAREOFANIMALS-04",
@@ -5717,10 +5717,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 31.41
-      },
       {
         "date": "2026-05-28",
         "avg": 30.35
@@ -6076,6 +6072,10 @@
       {
         "date": "2026-11-17",
         "avg": 22.34
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 22.34
       }
     ],
     "story": {
@@ -6127,7 +6127,7 @@
         "color": "#8f6745"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "SKULLPANDA-HYPEPANDA-05",
@@ -6155,10 +6155,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 36.17
-      },
       {
         "date": "2026-05-28",
         "avg": 35.3
@@ -6514,6 +6510,10 @@
       {
         "date": "2026-11-17",
         "avg": 50.47
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 50.47
       }
     ],
     "story": {
@@ -6565,7 +6565,7 @@
         "color": "#ff7eb6"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "SKULLPANDA-ACTIONCUT-06",
@@ -6593,10 +6593,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 54.49
-      },
       {
         "date": "2026-05-28",
         "avg": 54.88
@@ -6952,6 +6948,10 @@
       {
         "date": "2026-11-17",
         "avg": 21.49
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 21.49
       }
     ],
     "story": {
@@ -7003,7 +7003,7 @@
         "color": "#6bd6ff"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "SKULLPANDA-CANDYMONSTER-07",
@@ -7031,10 +7031,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 45.95
-      },
       {
         "date": "2026-05-28",
         "avg": 44.32
@@ -7390,6 +7386,10 @@
       {
         "date": "2026-11-17",
         "avg": 30.99
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 30.99
       }
     ],
     "story": {
@@ -7441,7 +7441,7 @@
         "color": "#ffc857"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "SKULLPANDA-LAIDBACK-08",
@@ -7469,10 +7469,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 36.46
-      },
       {
         "date": "2026-05-28",
         "avg": 36.85
@@ -7828,6 +7824,10 @@
       {
         "date": "2026-11-17",
         "avg": 31.95
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 31.95
       }
     ],
     "story": {
@@ -7879,7 +7879,7 @@
         "color": "#b8e986"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "MOLLY-SPACE-100-S1-01",
@@ -7907,10 +7907,6 @@
     "signal_en": "Low-premium candidate",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 46.98
-      },
       {
         "date": "2026-05-28",
         "avg": 48.42
@@ -8266,6 +8262,10 @@
       {
         "date": "2026-11-17",
         "avg": 18.0
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 18.0
       }
     ],
     "story": {
@@ -8326,7 +8326,7 @@
         "color": "#6bd6ff"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "MOLLY-SPACE-100-S2-02",
@@ -8354,10 +8354,6 @@
     "signal_en": "Low-premium candidate",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 64.14
-      },
       {
         "date": "2026-05-28",
         "avg": 63.73
@@ -8713,6 +8709,10 @@
       {
         "date": "2026-11-17",
         "avg": 18.0
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 18.0
       }
     ],
     "story": {
@@ -8764,7 +8764,7 @@
         "color": "#6bd6ff"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "MOLLY-SPACE-100-S3-03",
@@ -8792,10 +8792,6 @@
     "signal_en": "Low-premium candidate",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 35.44
-      },
       {
         "date": "2026-05-28",
         "avg": 35.19
@@ -9151,6 +9147,10 @@
       {
         "date": "2026-11-17",
         "avg": 18.0
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 18.0
       }
     ],
     "story": {
@@ -9202,7 +9202,7 @@
         "color": "#ff7eb6"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "MOLLY-MYCHILDHOOD-04",
@@ -9230,10 +9230,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 45.97
-      },
       {
         "date": "2026-05-28",
         "avg": 45.96
@@ -9589,6 +9585,10 @@
       {
         "date": "2026-11-17",
         "avg": 160.0
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 160.0
       }
     ],
     "story": {
@@ -9640,7 +9640,7 @@
         "color": "#b8e986"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "MOLLY-IMAGINARY-05",
@@ -9668,10 +9668,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 36.6
-      },
       {
         "date": "2026-05-28",
         "avg": 34.91
@@ -10027,6 +10023,10 @@
       {
         "date": "2026-11-17",
         "avg": 155.0
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 155.0
       }
     ],
     "story": {
@@ -10078,7 +10078,7 @@
         "color": "#9f8cff"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "MOLLY-DAYDREAM-06",
@@ -10106,10 +10106,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 59.95
-      },
       {
         "date": "2026-05-28",
         "avg": 57.45
@@ -10465,6 +10461,10 @@
       {
         "date": "2026-11-17",
         "avg": 185.0
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 185.0
       }
     ],
     "story": {
@@ -10516,7 +10516,7 @@
         "color": "#ff8a5b"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "MOLLY-SCHOOLLIFE-07",
@@ -10544,10 +10544,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 38.41
-      },
       {
         "date": "2026-05-28",
         "avg": 38.07
@@ -10903,6 +10899,10 @@
       {
         "date": "2026-11-17",
         "avg": 185.0
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 185.0
       }
     ],
     "story": {
@@ -10954,7 +10954,7 @@
         "color": "#e0d6c8"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "MOLLY-STEAMPUNK-08",
@@ -10982,10 +10982,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 41.0
-      },
       {
         "date": "2026-05-28",
         "avg": 41.14
@@ -11341,6 +11337,10 @@
       {
         "date": "2026-11-17",
         "avg": 165.49
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 165.49
       }
     ],
     "story": {
@@ -11392,7 +11392,7 @@
         "color": "#8f6745"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "DIMOO-WORLD-01",
@@ -11420,10 +11420,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 27.96
-      },
       {
         "date": "2026-05-28",
         "avg": 26.43
@@ -11779,6 +11775,10 @@
       {
         "date": "2026-11-17",
         "avg": 26.47
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 26.47
       }
     ],
     "story": {
@@ -11830,7 +11830,7 @@
         "color": "#65d39b"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "DIMOO-DATING-02",
@@ -11858,10 +11858,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 40.37
-      },
       {
         "date": "2026-05-28",
         "avg": 38.94
@@ -12217,6 +12213,10 @@
       {
         "date": "2026-11-17",
         "avg": 24.99
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 24.99
       }
     ],
     "story": {
@@ -12268,7 +12268,7 @@
         "color": "#ff7eb6"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "DIMOO-JURASSIC-03",
@@ -12296,10 +12296,6 @@
     "signal_en": "Low-premium candidate",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 29.91
-      },
       {
         "date": "2026-05-28",
         "avg": 30.08
@@ -12655,6 +12651,10 @@
       {
         "date": "2026-11-17",
         "avg": 17.49
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 17.49
       }
     ],
     "story": {
@@ -12706,7 +12706,7 @@
         "color": "#8f6745"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "DIMOO-SPACETRAVEL-04",
@@ -12734,10 +12734,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 31.56
-      },
       {
         "date": "2026-05-28",
         "avg": 30.0
@@ -13093,6 +13089,10 @@
       {
         "date": "2026-11-17",
         "avg": 29.49
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 29.49
       }
     ],
     "story": {
@@ -13144,7 +13144,7 @@
         "color": "#191c1d"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "DIMOO-AQUARIUM-05",
@@ -13172,10 +13172,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 35.78
-      },
       {
         "date": "2026-05-28",
         "avg": 35.99
@@ -13531,6 +13527,10 @@
       {
         "date": "2026-11-17",
         "avg": 32.99
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 32.99
       }
     ],
     "story": {
@@ -13582,7 +13582,7 @@
         "color": "#6bd6ff"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "DIMOO-NOSLEEP-06",
@@ -13610,10 +13610,6 @@
     "signal_en": "Low-premium candidate",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 45.89
-      },
       {
         "date": "2026-05-28",
         "avg": 47.06
@@ -13969,6 +13965,10 @@
       {
         "date": "2026-11-17",
         "avg": 19.0
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 19.0
       }
     ],
     "story": {
@@ -14020,7 +14020,7 @@
         "color": "#9f8cff"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "DIMOO-MIDNIGHT-07",
@@ -14048,10 +14048,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 33.06
-      },
       {
         "date": "2026-05-28",
         "avg": 33.4
@@ -14407,6 +14403,10 @@
       {
         "date": "2026-11-17",
         "avg": 35.16
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 35.16
       }
     ],
     "story": {
@@ -14458,7 +14458,7 @@
         "color": "#d95c50"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "DIMOO-ZODIAC-08",
@@ -14486,10 +14486,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 36.05
-      },
       {
         "date": "2026-05-28",
         "avg": 36.32
@@ -14845,6 +14841,10 @@
       {
         "date": "2026-11-17",
         "avg": 28.0
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 28.0
       }
     ],
     "story": {
@@ -14896,7 +14896,7 @@
         "color": "#ffc857"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "HIRONO-LITTLE-MISCHIEF-01",
@@ -14924,10 +14924,6 @@
     "signal_en": "Low-premium candidate",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 31.81
-      },
       {
         "date": "2026-05-28",
         "avg": 30.93
@@ -15283,6 +15279,10 @@
       {
         "date": "2026-11-17",
         "avg": 18.99
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 18.99
       }
     ],
     "story": {
@@ -15334,7 +15334,7 @@
         "color": "#ff8a5b"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "HIRONO-CITYOFMERCY-02",
@@ -15362,10 +15362,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 59.02
-      },
       {
         "date": "2026-05-28",
         "avg": 56.48
@@ -15721,6 +15717,10 @@
       {
         "date": "2026-11-17",
         "avg": 41.58
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 41.58
       }
     ],
     "story": {
@@ -15772,7 +15772,7 @@
         "color": "#6389a8"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "HIRONO-OTHERONE-03",
@@ -15800,10 +15800,6 @@
     "signal_en": "Low-premium candidate",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 38.35
-      },
       {
         "date": "2026-05-28",
         "avg": 37.54
@@ -16159,6 +16155,10 @@
       {
         "date": "2026-11-17",
         "avg": 18.99
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 18.99
       }
     ],
     "story": {
@@ -16210,7 +16210,7 @@
         "color": "#e0d6c8"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "HIRONO-RESHAPE-04",
@@ -16238,10 +16238,6 @@
     "signal_en": "Track / hold",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 42.04
-      },
       {
         "date": "2026-05-28",
         "avg": 41.15
@@ -16597,6 +16593,10 @@
       {
         "date": "2026-11-17",
         "avg": 15.0
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 15.0
       }
     ],
     "story": {
@@ -16615,7 +16615,7 @@
         "source_url": "https://images.stockx.com/images/Pop-Mart-Hirono-Reshape-Figure.jpg"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "HIRONO-SHELTER-05",
@@ -16643,10 +16643,6 @@
     "signal_en": "Low-premium candidate",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 59.7
-      },
       {
         "date": "2026-05-28",
         "avg": 57.8
@@ -17002,6 +16998,10 @@
       {
         "date": "2026-11-17",
         "avg": 15.0
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 15.0
       }
     ],
     "story": {
@@ -17077,7 +17077,7 @@
         "color": "#8f6745"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "HIRONO-MIME-06",
@@ -17105,10 +17105,6 @@
     "signal_en": "Low-premium candidate",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 52.6
-      },
       {
         "date": "2026-05-28",
         "avg": 51.54
@@ -17464,6 +17460,10 @@
       {
         "date": "2026-11-17",
         "avg": 16.5
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 16.5
       }
     ],
     "story": {
@@ -17515,7 +17515,7 @@
         "color": "#191c1d"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "CRYBABY-SADCLUB-01",
@@ -17543,10 +17543,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 40.41
-      },
       {
         "date": "2026-05-28",
         "avg": 39.08
@@ -17902,6 +17898,10 @@
       {
         "date": "2026-11-17",
         "avg": 29.49
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 29.49
       }
     ],
     "story": {
@@ -17957,7 +17957,7 @@
         "color": "#50e3c2"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "CRYBABY-LONELYCHRISTMAS-02",
@@ -17985,10 +17985,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 50.33
-      },
       {
         "date": "2026-05-28",
         "avg": 48.38
@@ -18344,6 +18340,10 @@
       {
         "date": "2026-11-17",
         "avg": 46.0
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 46.0
       }
     ],
     "story": {
@@ -18395,7 +18395,7 @@
         "color": "#d95c50"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "CRYBABY-MONSTERTEARS-03",
@@ -18423,10 +18423,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 53.34
-      },
       {
         "date": "2026-05-28",
         "avg": 54.18
@@ -18782,6 +18778,10 @@
       {
         "date": "2026-11-17",
         "avg": 37.25
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 37.25
       }
     ],
     "story": {
@@ -18833,7 +18833,7 @@
         "color": "#9f8cff"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "CRYBABY-POWERPUFF-04",
@@ -18861,10 +18861,6 @@
     "signal_en": "Track / hold",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 35.84
-      },
       {
         "date": "2026-05-28",
         "avg": 35.25
@@ -19220,6 +19216,10 @@
       {
         "date": "2026-11-17",
         "avg": 18.56
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 18.56
       }
     ],
     "story": {
@@ -19295,7 +19295,7 @@
         "color": "#191c1d"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "CRYBABY-CHEERUP-05",
@@ -19323,10 +19323,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 57.12
-      },
       {
         "date": "2026-05-28",
         "avg": 56.99
@@ -19682,6 +19678,10 @@
       {
         "date": "2026-11-17",
         "avg": 26.99
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 26.99
       }
     ],
     "story": {
@@ -19733,7 +19733,7 @@
         "color": "#ffc857"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "SWEETBEAN-SUPERMARKET-01",
@@ -19761,10 +19761,6 @@
     "signal_en": "Caution",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 33.59
-      },
       {
         "date": "2026-05-28",
         "avg": 32.24
@@ -20120,6 +20116,10 @@
       {
         "date": "2026-11-17",
         "avg": 18.49
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 18.49
       }
     ],
     "story": {
@@ -20171,7 +20171,7 @@
         "color": "#ff7eb6"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "SWEETBEAN-ANIMALS-02",
@@ -20199,10 +20199,6 @@
     "signal_en": "Track / hold",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 64.76
-      },
       {
         "date": "2026-05-28",
         "avg": 64.48
@@ -20558,6 +20554,10 @@
       {
         "date": "2026-11-17",
         "avg": 15.14
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 15.14
       }
     ],
     "story": {
@@ -20609,7 +20609,7 @@
         "color": "#b8e986"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "SWEETBEAN-AKIHABARA-03",
@@ -20637,10 +20637,6 @@
     "signal_en": "Track / hold",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 30.86
-      },
       {
         "date": "2026-05-28",
         "avg": 31.67
@@ -20996,6 +20992,10 @@
       {
         "date": "2026-11-17",
         "avg": 15.14
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 15.14
       }
     ],
     "story": {
@@ -21047,7 +21047,7 @@
         "color": "#9f8cff"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "PUCKY-FOREST-01",
@@ -21075,10 +21075,6 @@
     "signal_en": "Low-premium candidate",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 45.24
-      },
       {
         "date": "2026-05-28",
         "avg": 43.83
@@ -21434,6 +21430,10 @@
       {
         "date": "2026-11-17",
         "avg": 20.24
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 20.24
       }
     ],
     "story": {
@@ -21485,7 +21485,7 @@
         "color": "#65d39b"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   },
   {
     "sku": "PUCKY-SLEEPINGBABIES-02",
@@ -21513,10 +21513,6 @@
     "signal_en": "Track / hold",
     "dataSource": "live",
     "priceHistory": [
-      {
-        "date": "2026-05-27",
-        "avg": 42.92
-      },
       {
         "date": "2026-05-28",
         "avg": 43.3
@@ -21872,6 +21868,10 @@
       {
         "date": "2026-11-17",
         "avg": 23.96
+      },
+      {
+        "date": "2026-11-23",
+        "avg": 23.96
       }
     ],
     "story": {
@@ -21923,6 +21923,6 @@
         "color": "#ffc857"
       }
     ],
-    "lastUpdated": "2026-11-17"
+    "lastUpdated": "2026-11-23"
   }
 ]

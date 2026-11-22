@@ -21,7 +21,7 @@
   "refreshIntervalHours": 168,
   "affiliateUrl": "https://www.ebay.com/sch/i.html?_nkw=Pop+Mart+MOLLY+Steampunk",
   "retailPrice": 16.0,
-  "lastUpdated": "2026-11-17",
+  "lastUpdated": "2026-11-23",
   "marketData": {
     "avgSoldPrice": 162.74,
     "medianSoldPrice": 165.49,
@@ -45,10 +45,6 @@
     "provider": "ebay-local"
   },
   "priceHistory": [
-    {
-      "date": "2026-05-27",
-      "avg": 41.0
-    },
     {
       "date": "2026-05-28",
       "avg": 41.14
@@ -403,6 +399,10 @@
     },
     {
       "date": "2026-11-17",
+      "avg": 165.49
+    },
+    {
+      "date": "2026-11-23",
       "avg": 165.49
     }
   ],

@@ -21,7 +21,7 @@
   "refreshIntervalHours": 168,
   "affiliateUrl": "https://www.ebay.com/sch/i.html?_nkw=Pop+Mart+THE+MONSTERS+Zodiac+Labubu",
   "retailPrice": 15.0,
-  "lastUpdated": "2026-11-17",
+  "lastUpdated": "2026-11-23",
   "marketData": {
     "avgSoldPrice": 73.78,
     "medianSoldPrice": 45.07,
@@ -45,10 +45,6 @@
     "provider": "ebay-local"
   },
   "priceHistory": [
-    {
-      "date": "2026-05-27",
-      "avg": 52.84
-    },
     {
       "date": "2026-05-28",
       "avg": 51.98
@@ -403,6 +399,10 @@
     },
     {
       "date": "2026-11-17",
+      "avg": 45.07
+    },
+    {
+      "date": "2026-11-23",
       "avg": 45.07
     }
   ],
