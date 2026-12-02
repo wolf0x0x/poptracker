@@ -21,7 +21,7 @@
   "refreshIntervalHours": 168,
   "affiliateUrl": "https://www.ebay.com/sch/i.html?_nkw=Pop+Mart+CRYBABY+Cheer+Up",
   "retailPrice": 15.0,
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-03",
   "marketData": {
     "avgSoldPrice": 63.39,
     "medianSoldPrice": 26.99,
@@ -45,10 +45,6 @@
     "provider": "ebay-local"
   },
   "priceHistory": [
-    {
-      "date": "2026-06-01",
-      "avg": 54.76
-    },
     {
       "date": "2026-06-02",
       "avg": 52.23
@@ -403,6 +399,10 @@
     },
     {
       "date": "2026-12-01",
+      "avg": 26.99
+    },
+    {
+      "date": "2026-12-03",
       "avg": 26.99
     }
   ],

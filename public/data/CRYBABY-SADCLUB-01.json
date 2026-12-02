@@ -21,7 +21,7 @@
   "refreshIntervalHours": 24,
   "affiliateUrl": "https://www.ebay.com/sch/i.html?_nkw=Pop+Mart+CRYBABY+Sad+Club",
   "retailPrice": 16.99,
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-03",
   "marketData": {
     "avgSoldPrice": 91.75,
     "medianSoldPrice": 29.49,
@@ -45,10 +45,6 @@
     "provider": "ebay-local"
   },
   "priceHistory": [
-    {
-      "date": "2026-06-01",
-      "avg": 38.74
-    },
     {
       "date": "2026-06-02",
       "avg": 35.72
@@ -403,6 +399,10 @@
     },
     {
       "date": "2026-12-01",
+      "avg": 29.49
+    },
+    {
+      "date": "2026-12-03",
       "avg": 29.49
     }
   ],

@@ -21,7 +21,7 @@
   "refreshIntervalHours": 168,
   "affiliateUrl": "https://www.ebay.com/sch/i.html?_nkw=Pop+Mart+THE+MONSTERS+Space+Labubu",
   "retailPrice": 15.0,
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-03",
   "marketData": {
     "avgSoldPrice": 23.18,
     "medianSoldPrice": 20.26,
@@ -45,10 +45,6 @@
     "provider": "ebay-local"
   },
   "priceHistory": [
-    {
-      "date": "2026-06-01",
-      "avg": 47.46
-    },
     {
       "date": "2026-06-02",
       "avg": 48.09
@@ -403,6 +399,10 @@
     },
     {
       "date": "2026-12-01",
+      "avg": 20.26
+    },
+    {
+      "date": "2026-12-03",
       "avg": 20.26
     }
   ],
