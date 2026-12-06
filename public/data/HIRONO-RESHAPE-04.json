@@ -21,7 +21,7 @@
   "refreshIntervalHours": 168,
   "affiliateUrl": "https://www.ebay.com/sch/i.html?_nkw=Pop+Mart+HIRONO+Reshape",
   "retailPrice": 16.0,
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-07",
   "marketData": {
     "avgSoldPrice": 26.63,
     "medianSoldPrice": 15.0,
@@ -45,10 +45,6 @@
     "provider": "ebay-local"
   },
   "priceHistory": [
-    {
-      "date": "2026-06-03",
-      "avg": 39.45
-    },
     {
       "date": "2026-06-04",
       "avg": 39.08
@@ -403,6 +399,10 @@
     },
     {
       "date": "2026-12-05",
+      "avg": 15.0
+    },
+    {
+      "date": "2026-12-07",
       "avg": 15.0
     }
   ],

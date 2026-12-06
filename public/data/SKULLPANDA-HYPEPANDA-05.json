@@ -21,7 +21,7 @@
   "refreshIntervalHours": 168,
   "affiliateUrl": "https://www.ebay.com/sch/i.html?_nkw=Pop+Mart+SKULLPANDA+Hypepanda",
   "retailPrice": 15.0,
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-07",
   "marketData": {
     "avgSoldPrice": 95.08,
     "medianSoldPrice": 50.47,
@@ -45,10 +45,6 @@
     "provider": "ebay-local"
   },
   "priceHistory": [
-    {
-      "date": "2026-06-03",
-      "avg": 33.76
-    },
     {
       "date": "2026-06-04",
       "avg": 33.61
@@ -403,6 +399,10 @@
     },
     {
       "date": "2026-12-05",
+      "avg": 50.47
+    },
+    {
+      "date": "2026-12-07",
       "avg": 50.47
     }
   ],
