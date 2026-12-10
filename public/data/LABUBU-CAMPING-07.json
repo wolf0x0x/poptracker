@@ -21,7 +21,7 @@
   "refreshIntervalHours": 168,
   "affiliateUrl": "https://www.ebay.com/sch/i.html?_nkw=Pop+Mart+THE+MONSTERS+Camping+Labubu",
   "retailPrice": 15.0,
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-11",
   "marketData": {
     "avgSoldPrice": 53.45,
     "medianSoldPrice": 26.99,
@@ -45,10 +45,6 @@
     "provider": "ebay-local"
   },
   "priceHistory": [
-    {
-      "date": "2026-06-05",
-      "avg": 58.93
-    },
     {
       "date": "2026-06-06",
       "avg": 59.96
@@ -403,6 +399,10 @@
     },
     {
       "date": "2026-12-09",
+      "avg": 26.99
+    },
+    {
+      "date": "2026-12-11",
       "avg": 26.99
     }
   ],

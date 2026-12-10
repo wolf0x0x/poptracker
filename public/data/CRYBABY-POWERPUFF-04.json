@@ -21,7 +21,7 @@
   "refreshIntervalHours": 24,
   "affiliateUrl": "https://www.ebay.com/sch/i.html?_nkw=Pop+Mart+CRYBABY+Powerpuff+Girls",
   "retailPrice": 17.99,
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-11",
   "marketData": {
     "avgSoldPrice": 27.44,
     "medianSoldPrice": 18.56,
@@ -45,10 +45,6 @@
     "provider": "ebay-local"
   },
   "priceHistory": [
-    {
-      "date": "2026-06-05",
-      "avg": 33.63
-    },
     {
       "date": "2026-06-06",
       "avg": 31.95
@@ -403,6 +399,10 @@
     },
     {
       "date": "2026-12-09",
+      "avg": 18.56
+    },
+    {
+      "date": "2026-12-11",
       "avg": 18.56
     }
   ],
