@@ -21,7 +21,7 @@
   "refreshIntervalHours": 168,
   "affiliateUrl": "https://www.ebay.com/sch/i.html?_nkw=Pop+Mart+SKULLPANDA+City+of+Night",
   "retailPrice": 15.0,
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-13",
   "marketData": {
     "avgSoldPrice": 74.18,
     "medianSoldPrice": 29.99,
@@ -45,10 +45,6 @@
     "provider": "ebay-local"
   },
   "priceHistory": [
-    {
-      "date": "2026-06-06",
-      "avg": 36.9
-    },
     {
       "date": "2026-06-07",
       "avg": 36.78
@@ -403,6 +399,10 @@
     },
     {
       "date": "2026-12-11",
+      "avg": 29.99
+    },
+    {
+      "date": "2026-12-13",
       "avg": 29.99
     }
   ],

@@ -21,7 +21,7 @@
   "refreshIntervalHours": 168,
   "affiliateUrl": "https://www.ebay.com/sch/i.html?_nkw=Pop+Mart+THE+MONSTERS+Catch+Me+If+You+Can+Labubu",
   "retailPrice": 15.0,
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-13",
   "marketData": {
     "avgSoldPrice": 214.11,
     "medianSoldPrice": 159.5,
@@ -45,10 +45,6 @@
     "provider": "ebay-local"
   },
   "priceHistory": [
-    {
-      "date": "2026-06-06",
-      "avg": 49.66
-    },
     {
       "date": "2026-06-07",
       "avg": 51.35
@@ -403,6 +399,10 @@
     },
     {
       "date": "2026-12-11",
+      "avg": 159.5
+    },
+    {
+      "date": "2026-12-13",
       "avg": 159.5
     }
   ],
