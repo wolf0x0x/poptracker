@@ -21,7 +21,7 @@
   "refreshIntervalHours": 168,
   "affiliateUrl": "https://www.ebay.com/sch/i.html?_nkw=Pop+Mart+THE+MONSTERS+Art+Labubu",
   "retailPrice": 15.0,
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-17",
   "marketData": {
     "avgSoldPrice": 31.36,
     "medianSoldPrice": 26.82,
@@ -45,10 +45,6 @@
     "provider": "ebay-local"
   },
   "priceHistory": [
-    {
-      "date": "2026-06-08",
-      "avg": 34.1
-    },
     {
       "date": "2026-06-09",
       "avg": 33.44
@@ -403,6 +399,10 @@
     },
     {
       "date": "2026-12-15",
+      "avg": 26.82
+    },
+    {
+      "date": "2026-12-17",
       "avg": 26.82
     }
   ],

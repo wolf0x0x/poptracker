@@ -21,7 +21,7 @@
   "refreshIntervalHours": 168,
   "affiliateUrl": "https://www.ebay.com/sch/i.html?_nkw=Pop+Mart+HIRONO+City+of+Mercy",
   "retailPrice": 15.0,
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-17",
   "marketData": {
     "avgSoldPrice": 40.17,
     "medianSoldPrice": 41.58,
@@ -45,10 +45,6 @@
     "provider": "ebay-local"
   },
   "priceHistory": [
-    {
-      "date": "2026-06-08",
-      "avg": 53.78
-    },
     {
       "date": "2026-06-09",
       "avg": 52.72
@@ -403,6 +399,10 @@
     },
     {
       "date": "2026-12-15",
+      "avg": 41.58
+    },
+    {
+      "date": "2026-12-17",
       "avg": 41.58
     }
   ],
