@@ -21,7 +21,7 @@
   "refreshIntervalHours": 168,
   "affiliateUrl": "https://www.ebay.com/sch/i.html?_nkw=Pop+Mart+DIMOO+Dating",
   "retailPrice": 15.0,
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "marketData": {
     "avgSoldPrice": 36.67,
     "medianSoldPrice": 24.99,
@@ -45,10 +45,6 @@
     "provider": "ebay-local"
   },
   "priceHistory": [
-    {
-      "date": "2026-06-11",
-      "avg": 39.73
-    },
     {
       "date": "2026-06-12",
       "avg": 38.81
@@ -403,6 +399,10 @@
     },
     {
       "date": "2026-12-21",
+      "avg": 24.99
+    },
+    {
+      "date": "2026-12-23",
       "avg": 24.99
     }
   ],
