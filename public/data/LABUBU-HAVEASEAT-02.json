@@ -21,7 +21,7 @@
   "refreshIntervalHours": 24,
   "affiliateUrl": "https://www.ebay.com/sch/i.html?_nkw=Pop+Mart+THE+MONSTERS+Have+Seat+Labubu",
   "retailPrice": 21.99,
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-31",
   "marketData": {
     "avgSoldPrice": 23.91,
     "medianSoldPrice": 23.49,
@@ -45,10 +45,6 @@
     "provider": "ebay-local"
   },
   "priceHistory": [
-    {
-      "date": "2026-06-15",
-      "avg": 19.99
-    },
     {
       "date": "2026-06-17",
       "avg": 19.99
@@ -403,6 +399,10 @@
     },
     {
       "date": "2026-12-29",
+      "avg": 23.49
+    },
+    {
+      "date": "2026-12-31",
       "avg": 23.49
     }
   ],
